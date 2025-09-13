@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clean the Park! 🌳🗑️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrap">
+    <header>
+      <h1>Clean the Park! 🌳🗑️</h1>
+      <div class="hud">
+        <div id="message">Click anywhere to start music & spawn trash</div>
+        <div id="level">Level: 1</div>
+      </div>
+    </header>
+    <div class="park" id="park" tabindex="0">
+      <div id="bin" aria-label="Trash Bin" title="Drop trash here">🗑️</div>
+      <div class="paw" id="paw">🐾</div>
+    </div>
+    <div class="tips">
+      Click items to catch them or drag them into the bin. Move your mouse close and trash will try to escape! ♻️
+    </div>
+  </div>
+  <script src="game.js" defer></script>
+</body>
+</html>
